@@ -1,1 +1,1 @@
-# big-data-analysis-team01
+# 대안 데이터 기반 씬파일러 신용평가(aCSS) 고도화
